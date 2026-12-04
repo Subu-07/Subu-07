@@ -7,7 +7,7 @@
 <p>
   <img src="https://img.shields.io/badge/📍_Chennai,_India-1e1e2e?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Experience-2%2B_Years-7C3AED?style=for-the-badge" />
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=7C3AED&label=Profile+Views" />
+  <img src="https://komarev.com/ghpvc/?username=Subu-07&style=for-the-badge&color=7C3AED&label=Profile+Views" />
 </p>
 
 <p>
@@ -75,7 +75,7 @@ const subhash = {
 <tr>
 <td width="50%" valign="top">
 
-#### ⚙️ [ZIRA Framework](https://github.com/YOUR_GITHUB_USERNAME/zira)
+#### ⚙️ [ZIRA Framework](https://github.com/Subu-07/zira)
 A lightweight, modular PHP framework engineered for minimal routing overhead and fast cold starts.
 
 `PHP` `Routing` `Performance`
@@ -83,7 +83,7 @@ A lightweight, modular PHP framework engineered for minimal routing overhead and
 </td>
 <td width="50%" valign="top">
 
-#### 🤖 [Project Two](https://github.com/YOUR_GITHUB_USERNAME/project-two)
+#### 🤖 [Project Two](https://github.com/Subu-07/project-two)
 One-line description of what it does and the impact it had.
 
 `Vue` `Laravel` `MySQL`
@@ -106,8 +106,8 @@ One-line description of what it does and the impact it had.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Subu-07&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Subu-07&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
 
 <img src="https://streak-stats.demolab.com?user=Subu-07&theme=tokyonight&hide_border=true" />
 
