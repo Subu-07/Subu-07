@@ -104,7 +104,7 @@ One-line description of what it does and the impact it had.
 
 ### 📊 GitHub Stats
 
-
+<div align="center">
 
 <img src="https://streak-stats.demolab.com?user=Subu-07&theme=tokyonight&hide_border=true" />
 
